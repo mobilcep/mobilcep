@@ -50,7 +50,7 @@ kod ajanına, doğrulanmış testlerden açık kaynak uygulama marketine.
 </tr>
 <tr>
 <td colspan="2"><a href="https://pusulamx.com"><img src="assets/kart-pusulam.png" alt="Pusulam"></a>
-<b>🧭 Pusulam</b> — Esnaf ve KOBİ'ler için ön muhasebe, hızlı satış (POS), e-Fatura, çek-senet, Trendyol · Hepsiburada · N11 · Amazon entegrasyonu ve içinde Numex AI işletme asistanı. 7 gün ücretsiz.<br>
+<b>🧭 Pusulam</b> — Esnaf ve KOBİ'ler için ön muhasebe, hızlı satış (POS), e-Fatura, çek-senet, Trendyol · Hepsiburada · N11 · Amazon entegrasyonu ve içinde Numex AI işletme asistanı. 15 gün ücretsiz; Google Play ve App Store uygulaması var.<br>
 👉 <a href="https://pusulamx.com"><b>pusulamx.com</b></a></td>
 </tr>
 </table>
